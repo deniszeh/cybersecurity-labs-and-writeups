@@ -1,0 +1,20 @@
+# Secrets
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.ovpn
+
+# Big lab files
+*.pcap
+*.pcapng
+*.iso
+*.ova
+*.vdi
+*.vmdk
+rockyou.txt
+
+# Python
+__pycache__/
+.venv/
